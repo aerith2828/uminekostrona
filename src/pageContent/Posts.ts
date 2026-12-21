@@ -8,6 +8,13 @@ export interface PostData {
 }
 
 export const posts: PostData[] = [
+    {
+    title: 'Radio Uminepol',
+    author: 'Administracja',
+    date: new Date('2026-12-16'),
+    embed: 'https://www.youtube.com/watch?v=aNPD4f3tqoo',
+    content: 'Inicjatywą naszych adminów Blackguna i Hilosiaka powstało radio Uminepol, które będzie spekulowało oraz rozgadywało się na temat świata 07th Expansion oraz visual novelek! Zapraszamy uprzejmie na seans :)',
+  },
   {
     title: 'Nowe anime Higurashi',
     author: 'Niveorum',
